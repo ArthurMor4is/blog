@@ -1,0 +1,40 @@
+/* GitHub's total can include reactions added outside the blog. Keep just
+   the two per-emoji counts and their English picker options on the post. */
+.gsc-reactions .gsc-reactions-count,
+.gsc-reactions
+  .gsc-emoji-button:not([aria-label*=" +1 "], [aria-label*=" Love "]),
+.gsc-reactions
+  .gsc-direct-reaction-button:not(:has([title*=" +1 "], [title*=" Love "])) {
+  display: none;
+}
+
+.gsc-reactions:not(:has(.gsc-direct-reaction-button)) .gsc-reactions-button {
+  width: auto;
+  height: 2.5rem;
+  padding: 0 1rem;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.gsc-reactions:not(:has(.gsc-direct-reaction-button))
+  .gsc-reactions-button
+  svg {
+  display: none;
+}
+
+.gsc-reactions:not(:has(.gsc-direct-reaction-button))
+  .gsc-reactions-button::after {
+  content: "👍 ❤️";
+  word-spacing: 0.5rem;
+}
+
+.gsc-reactions:not(:has(.gsc-direct-reaction-button))
+  .gsc-reactions-popover.bottom {
+  top: 3rem;
+}
+
+.gsc-reactions .gsc-reactions-popover > div:last-child {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
