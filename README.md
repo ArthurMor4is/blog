@@ -1,4 +1,4 @@
-# arthurfmorais.com
+# arthurmorais.dev
 
 Personal blog built with [Astro](https://astro.build), Tailwind CSS and TypeScript.
 
