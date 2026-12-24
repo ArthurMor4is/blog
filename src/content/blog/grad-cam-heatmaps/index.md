@@ -1,6 +1,6 @@
 ---
 title: "Grad-CAM: How to build heatmaps for classification problems"
-description: "Learn how Grad-CAM works to generate visual heatmaps that reveal which regions of an image a neural network focused on when making a classification decision."
+description: "Grad-CAM shows which parts of an image shaped a model’s prediction."
 date: 2023-03-27
 draft: false
 ---

@@ -1,6 +1,6 @@
 ---
 title: "A Cow in Every Cell"
-description: "A prison warden solves overcrowding with a herd of cows. Or so the thank-you letter would have you believe."
+description: "What can an overcrowded prison teach us about engineering?"
 date: 2026-12-18T17:32:10-03:00
 ---
 

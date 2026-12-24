@@ -1,6 +1,6 @@
 ---
 title: "Reducing Entropy: How Enter's Engineering Processes Legal Chaos"
-description: "How the Monitoring squad turns procedural noise into clean signal — a look at the engineering behind my current work at Enter."
+description: "Our team finds new court cases and matches them to client records."
 date: 2026-03-03
 ---
 

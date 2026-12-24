@@ -1,6 +1,6 @@
 ---
 title: "What movie should I watch?"
-description: "How I used Python and Pandas to create a must-watch movie list by combining rankings from IMDb, Rotten Tomatoes, and the book '1001 Movies You Must See Before You Die'."
+description: "I used Python and pandas to turn three movie lists into one watchlist."
 date: 2020-02-03
 draft: false
 ---
