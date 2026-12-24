@@ -2,7 +2,6 @@
 title: "A Cow in Every Cell"
 description: "A prison warden solves overcrowding with a herd of cows. Or so the thank-you letter would have you believe."
 date: 2026-12-18T17:32:10-03:00
-draft: false
 ---
 
 Once upon a time, there was a very crowded prison. Each cell, originally designed to hold `N` people, was home to more than `5*N` fine upstanding citizens. There was barely room to walk, eat, or even sleep.
